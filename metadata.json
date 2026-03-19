@@ -1,0 +1,5 @@
+{
+  "name": "韩语单词背诵助手",
+  "description": "一个支持单元筛选、词性过滤、顺序背诵和乱序练习的韩语学习工具，集成 Gemini TTS 语音功能。",
+  "requestFramePermissions": []
+}
